@@ -11,7 +11,12 @@ Robust all-weather localization is a critical capability for autonomous systems.
 
 ![alt text](fig/system.png)
 
+
+<div align="justify">
+
 The system transforms sparse, noisy radar scans into a globally consistent map and trajectory via three main modules: (1) a point cloud preprocessing stage for ego-velocity estimation and probabilistic feature extraction, (2) a scan-to-map registration module for local motion estimation, and (3) a global optimization module, where a factor graph leverages our novel co-visibility consistency factors to ensure global consistency.
+
+</div>
 
 
 ## 1\. Dependency
