@@ -6,6 +6,14 @@ Robust all-weather localization is a critical capability for autonomous systems.
 
 </div>
 
+
+##  0\. System architecture
+
+![alt text](fig/system.png)
+
+The system transforms sparse, noisy radar scans into a globally consistent map and trajectory via three main modules: (1) a point cloud preprocessing stage for ego-velocity estimation and probabilistic feature extraction, (2) a scan-to-map registration module for local motion estimation, and (3) a global optimization module, where a factor graph leverages our novel co-visibility consistency factors to ensure global consistency.
+
+
 ## 1\. Dependency
 
 ### 1.1 **RaCo-SLAM** requires the following libraries:
@@ -36,13 +44,8 @@ roslaunch raco_slam <your launch file name>.launch
 rosbay play <your rosbag>
 ```
 
-##  4\. System architecture
 
-![alt text](fig/system.png)
-
-The system transforms sparse, noisy radar scans into a globally consistent map and trajectory via three main modules: (1) a point cloud preprocessing stage for ego-velocity estimation and probabilistic feature extraction, (2) a scan-to-map registration module for local motion estimation, and (3) a global optimization module, where a factor graph leverages our novel co-visibility consistency factors to ensure global consistency.
-
-## 5\. Public dataset
+## 4\. Public dataset
 
 - **MSC dataset**: [page](https://mscrad4r.github.io/home/)
 - **NTU dataset**: [github](https://github.com/junzhang2016/NTU4DRadLM) 
