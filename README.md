@@ -35,7 +35,6 @@ The system transforms sparse, noisy radar scans into a globally consistent map a
 Use the following commands to download and compile the package.
 
 ```sh
-git clone https://github.com/anonymous4open/racoslam.git
 cd ..
 catkin_make
 ```
@@ -53,5 +52,5 @@ rosbay play <your rosbag>
 ## 4\. Public dataset
 
 - **MSC dataset**: [page](https://mscrad4r.github.io/home/)
-- **NTU dataset**: [github](https://github.com/junzhang2016/NTU4DRadLM) 
+- **NTU4DRadLM dataset**: [github](https://github.com/junzhang2016/NTU4DRadLM) 
 - **HeRCULES Dataset**: [page](https://sites.google.com/view/herculesdataset)
